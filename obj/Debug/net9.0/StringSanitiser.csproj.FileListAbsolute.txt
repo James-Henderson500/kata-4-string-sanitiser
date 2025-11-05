@@ -1,0 +1,14 @@
+/Users/james.henderson/_dev/kata-4-string-sanitiser/StringSanitiser/bin/Debug/net9.0/StringSanitiser
+/Users/james.henderson/_dev/kata-4-string-sanitiser/StringSanitiser/bin/Debug/net9.0/StringSanitiser.deps.json
+/Users/james.henderson/_dev/kata-4-string-sanitiser/StringSanitiser/bin/Debug/net9.0/StringSanitiser.runtimeconfig.json
+/Users/james.henderson/_dev/kata-4-string-sanitiser/StringSanitiser/bin/Debug/net9.0/StringSanitiser.dll
+/Users/james.henderson/_dev/kata-4-string-sanitiser/StringSanitiser/bin/Debug/net9.0/StringSanitiser.pdb
+/Users/james.henderson/_dev/kata-4-string-sanitiser/StringSanitiser/obj/Debug/net9.0/StringSanitiser.GeneratedMSBuildEditorConfig.editorconfig
+/Users/james.henderson/_dev/kata-4-string-sanitiser/StringSanitiser/obj/Debug/net9.0/StringSanitiser.AssemblyInfoInputs.cache
+/Users/james.henderson/_dev/kata-4-string-sanitiser/StringSanitiser/obj/Debug/net9.0/StringSanitiser.AssemblyInfo.cs
+/Users/james.henderson/_dev/kata-4-string-sanitiser/StringSanitiser/obj/Debug/net9.0/StringSanitiser.csproj.CoreCompileInputs.cache
+/Users/james.henderson/_dev/kata-4-string-sanitiser/StringSanitiser/obj/Debug/net9.0/StringSanitiser.dll
+/Users/james.henderson/_dev/kata-4-string-sanitiser/StringSanitiser/obj/Debug/net9.0/refint/StringSanitiser.dll
+/Users/james.henderson/_dev/kata-4-string-sanitiser/StringSanitiser/obj/Debug/net9.0/StringSanitiser.pdb
+/Users/james.henderson/_dev/kata-4-string-sanitiser/StringSanitiser/obj/Debug/net9.0/StringSanitiser.genruntimeconfig.cache
+/Users/james.henderson/_dev/kata-4-string-sanitiser/StringSanitiser/obj/Debug/net9.0/ref/StringSanitiser.dll
