@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StringSanitiser")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1486d10d1628522f679b7c12b7fd5de9ea6d89e2")]
 [assembly: System.Reflection.AssemblyProductAttribute("StringSanitiser")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StringSanitiser")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
